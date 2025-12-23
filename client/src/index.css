@@ -1,9 +1,15 @@
 @import "tailwindcss";
 
+@theme {
+  --background: var(--color-zinc-50);
+  --foreground: var(--color-zinc-900);
+  --accent: var(--color-purple-600);
+  --muted: var(--color-zinc-200);
+}
+
 :root {
-  --bg-color: #121212;
-  --text-color: #e0e0e0;
-  --accent-color: #bb86fc;
+  --bg-color: var(--background);
+  --text-color: var(--foreground);
 }
 
 body {
