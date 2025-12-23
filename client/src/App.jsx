@@ -61,30 +61,30 @@ function App() {
                 <span
                   className={`text-xs font-bold ${
                     message.role === "assistant"
-                      ? "text-green-500"
-                      : "text-blue-500"
+                      ? "text-green-600"
+                      : "text-blue-600"
                   }`}
                 >
-                  {message.role === "user" ? "You" : "Assistant"}
+                  {message.role === "user" ? "You" : "Agent"}
                 </span>
               </div>
-              <p className="text-sm text-zinc-300 leading-relaxed break-all">
+              <p className="text-sm font-medium text-zinc-900 leading-relaxed break-all">
                 {message.content}
               </p>
             </div>
           ) : null
         )}
         {isLoading ? (
-          <div className="mt-2 animate-pulse text-zinc-500 text-sm">
-            🤯 Thinking...
+          <div className="mt-2 animate-pulse text-zinc-900 text-sm">
+            🧠 Thinking...
           </div>
         ) : null}
       </div>
 
-      <div className="p-4 border-t border-zinc-800 bg-zinc-900/30">
+      <div className="p-4 border-t border-zinc-200 bg-zinc-200/30">
         <div className="flex gap-4">
           <div className="flex-1 relative group">
-            <span className="absolute left-4 top-1/2 -translate-y-1/2 text-green-500 animate-pulse">
+            <span className="absolute left-4 top-1/2 -translate-y-1/2 text-green-600 animate-pulse">
               &gt;
             </span>
             <input
@@ -99,7 +99,7 @@ function App() {
               ref={inputRef}
               type="text"
               placeholder="Type message..."
-              className="w-full bg-black border border-zinc-800 focus:border-zinc-700 focus:outline-none transition-colors text-zinc-100 placeholder:text-zinc-700 py-3 pl-8 pr-4 text-sm"
+              className="w-full bg-zinc-300 border text-zinc-900 font-medium border-zinc-200 focus:border-zinc-400 focus:outline-none transition-colors py-3 pl-8 pr-4 text-sm"
             />
           </div>
           <button
@@ -109,9 +109,9 @@ function App() {
               }
             }}
             disabled={!input.trim() || isLoading}
-            className="bg-zinc-800 text-zinc-400 px-6 text-sm font-bold hover:text-zinc-200 transition-all disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+            className="bg-zinc-800 text-zinc-300 px-6 text-sm font-bold hover:not-disabled:text-zinc-200 transition-all disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
           >
-            {isLoading ? "Sending..." : "Send"}
+            {isLoading ? "processing..." : "Send"}
           </button>
         </div>
       </div>
