@@ -1,0 +1,9 @@
+employee_id,name,department,role,location,experience_years,email
+EMP001,Amit Sharma,Engineering,Backend Developer,Bangalore,3,amit.sharma@company.com
+EMP002,Neha Verma,Engineering,Frontend Developer,Delhi,2,neha.verma@company.com
+EMP003,Rahul Mehta,Data,Data Analyst,Mumbai,4,rahul.mehta@company.com
+EMP004,Priya Singh,HR,HR Manager,Pune,6,priya.singh@company.com
+EMP005,Karan Patel,Sales,Sales Executive,Ahmedabad,1,karan.patel@company.com
+EMP006,Anjali Gupta,Engineering,DevOps Engineer,Hyderabad,5,anjali.gupta@company.com
+EMP007,Vivek Singh,Product,Product Manager,Bangalore,7,vivek.singh@company.com
+EMP008,Simran Kaur,Design,UI/UX Designer,Chandigarh,3,simran.kaur@company.com
